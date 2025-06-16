@@ -75,7 +75,7 @@
     "@tailwindcss/postcss": "^4.0.4",
     "@tailwindcss/typography": "^0.5.16",
     "@tanstack/router-plugin": "^1.102.1",
-    "@types/node": "^22.13.1",
+    "@types/node": "^24.0.3",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
